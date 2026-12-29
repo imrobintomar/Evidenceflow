@@ -4,9 +4,19 @@
   <img src="https://evidenceflow.in/logo.png" alt="EvidenceFlow" width="420">
 </a>
 
-### Systematic review and meta-analysis software
+# EvidenceFlow
 
-**[evidenceflow.in](https://evidenceflow.in)** · [Free tools](https://evidenceflow.in/tools) · [Pricing](https://evidenceflow.in/pricing) · [Blog](https://evidenceflow.in/blog)
+### Research. Review. Analyse. Synthesise. Publish.
+
+**An AI-powered evidence synthesis platform for systematic reviews, meta-analysis, literature screening and omics research.**
+
+[![Website](https://img.shields.io/badge/Website-evidenceflow.in-2563eb?style=for-the-badge)](https://evidenceflow.in/)
+[![Start Free](https://img.shields.io/badge/Start_Free-Sign_Up-dc2626?style=for-the-badge)](https://evidenceflow.in/signup)
+[![Free Tools](https://img.shields.io/badge/Free_Research_Tools-13-16a34a?style=for-the-badge)](https://evidenceflow.in/tools)
+[![Documentation](https://img.shields.io/badge/Documentation-Read_Docs-7c3aed?style=for-the-badge)](https://evidenceflow.in/app/docs)
+[![Pricing](https://img.shields.io/badge/Core_Platform-Free-059669?style=for-the-badge)](https://evidenceflow.in/pricing)
+
+**Used by researchers worldwide**
 
 </div>
 
@@ -14,59 +24,381 @@
 
 ## What is EvidenceFlow?
 
-EvidenceFlow is a systematic review and evidence synthesis platform with a free core workflow — literature import, screening, extraction, meta-analysis, and PRISMA 2020 reporting — plus paid AI-assisted screening, extraction, and manuscript drafting.
+**EvidenceFlow** is an AI-assisted systematic review and evidence synthesis platform designed to simplify the entire research process, from literature discovery and screening to data extraction, statistical analysis and publication-ready reporting.
 
-It's built for researchers, clinicians, and bioinformaticians running systematic reviews, meta-analyses, and evidence synthesis projects who want one place to go from research question to publication, instead of stitching together Excel, RevMan, a reference manager, and a separate PRISMA diagram tool.
+It brings multiple research workflows together in one workspace, eliminating the need to move continuously between spreadsheets, reference managers, screening applications and statistical software.
 
-## What it can do
+Whether you are conducting a clinical systematic review, a meta-analysis, a biomedical literature review or an omics-focused evidence synthesis, EvidenceFlow provides an integrated research environment.
 
-- **Literature import** — pull in results from PubMed/NCBI live search, or upload RIS, BibTeX, CSV, or PubMed XML exports from any database, with automatic duplicate detection.
-- **Title/abstract and full-text screening** — dual-reviewer screening with conflict tracking, plus optional AI-assisted screening suggestions a human still confirms.
-- **Structured data extraction** — PICO, dichotomous and continuous outcome data, and extraction templates, with optional AI auto-fill.
-- **Risk of bias assessment** — Cochrane RoB 2 (randomized trials), ROBINS-I (non-randomized studies), and the Newcastle-Ottawa Scale (cohort/case-control), each with the full signalling-question algorithm and auto-suggested judgments a reviewer can override.
-- **Meta-analysis** — fixed-effect and random-effects pooling (DerSimonian-Laird or REML), Mantel-Haenszel and Peto for dichotomous data, subgroup analysis, meta-regression, publication bias tests (Egger's, trim-and-fill), sensitivity analysis, and forest/funnel plots.
-- **PRISMA 2020 reporting** — flow diagram counts generated automatically from your actual screening and retrieval data, not re-entered by hand.
-- **Export** — PDF, Word, CSV, JSON, and PRISMA 2020 flow diagrams at any stage.
+EvidenceFlow is designed for:
 
-The core workflow is free, with no subscription or seat limits. AI-assisted screening, extraction auto-fill, and manuscript drafting are a paid upgrade.
+- Clinical researchers and healthcare professionals.
+- Systematic review and meta-analysis researchers.
+- Medical students and postgraduate researchers.
+- Epidemiologists and public health researchers.
+- Bioinformaticians and computational biologists.
+- Academic institutions and research organisations.
+- Research teams conducting collaborative evidence synthesis.
 
-## How to use it
+**Our goal:** Make rigorous evidence synthesis more accessible, reproducible and efficient.
 
-1. **[Sign up](https://evidenceflow.in/signup)** and create a project — pick a review type (systematic review, scoping, rapid, umbrella, or narrative) and define your research question or PICO elements.
-2. **Import literature** — run a live PubMed search or upload exports from your other databases.
-3. **Screen** title/abstract, then full-text, with your team.
-4. **Extract data** and assess risk of bias on your included studies.
-5. **Run the meta-analysis** and generate your PRISMA 2020 flow diagram.
-6. **Export** your results and write up the review.
+## What can EvidenceFlow do?
 
-No installation needed — EvidenceFlow runs entirely in the browser at [evidenceflow.in](https://evidenceflow.in).
+EvidenceFlow connects the major stages of systematic reviews and evidence synthesis.
 
-## Free tools
+### 1. Literature Discovery and Import
 
-Every tool below is free to use, no sign-up required.
+Bring research publications into one organised workspace.
 
-| Tool | What it does |
+- Direct PubMed search and import.
+- PubMed XML import.
+- RIS reference import.
+- BibTeX import.
+- CSV literature import.
+- Automatic duplicate detection.
+- Organised literature management.
+
+### 2. AI-Assisted Literature Screening
+
+Screen thousands of research records using an organised review workflow.
+
+- AI-assisted relevance scoring.
+- Title and abstract screening.
+- Full-text screening.
+- Include, exclude and maybe decisions.
+- Independent reviewer assessments.
+- Blind dual-review workflow.
+- Conflict detection and resolution.
+- Screening progress tracking.
+
+Human reviewers retain control over final study-selection decisions.
+
+### 3. Structured Data Extraction
+
+Collect research information using structured extraction forms.
+
+- Study characteristics.
+- Population and intervention details.
+- Comparator and outcome information.
+- Sample sizes.
+- Continuous and dichotomous outcome data.
+- Effect sizes and confidence intervals.
+- Risk-of-bias information.
+- AI-assisted extraction auto-fill.
+
+### 4. Risk of Bias Assessment
+
+Assess methodological quality with the tool that matches your study design.
+
+- Cochrane RoB 2 (randomized trials).
+- ROBINS-I (non-randomized studies of interventions).
+- Newcastle-Ottawa Scale (cohort and case-control studies).
+- Signalling-question algorithms with auto-suggested judgments.
+- Dual-assessor comparison with conflict flagging.
+
+### 5. Meta-Analysis and Statistical Analysis
+
+Perform statistical synthesis without transferring extracted data into another application.
+
+Supported capabilities include:
+
+- Fixed-effect meta-analysis.
+- Random-effects meta-analysis.
+- DerSimonian–Laird or REML tau² estimation.
+- Mantel–Haenszel methods.
+- Peto methods.
+- Cohen's d.
+- Hedges' g.
+- Odds ratios and risk ratios.
+- Mean differences and standardised mean differences.
+- Cochran's Q.
+- I² heterogeneity.
+- Subgroup analysis and meta-regression.
+- Publication bias tests (Egger's, trim-and-fill).
+- Forest plots.
+- Funnel plots.
+
+### 6. PRISMA 2020 Reporting
+
+Generate PRISMA 2020 flow diagrams using your review data.
+
+- Records identified.
+- Duplicate records removed.
+- Records screened.
+- Records excluded.
+- Full-text reports assessed.
+- Reports excluded with reasons.
+- Studies included.
+- Exportable PRISMA diagrams.
+
+### 7. Omics Evidence Synthesis
+
+EvidenceFlow also supports research workflows involving biomedical and genomic evidence.
+
+- GWAS variant aggregation.
+- Gene-level RNA-seq evidence summaries.
+- Rare-variant exploration.
+- Chromosome-level Manhattan plots.
+- Omics-focused evidence synthesis.
+
+### 8. Collaborative Research
+
+Conduct systematic reviews with multiple researchers.
+
+- Team-based projects.
+- Role-based access.
+- Independent reviewer screening.
+- Conflict resolution.
+- Review activity tracking.
+- Research audit trails.
+
+### 9. Research Reporting and Export
+
+Export research outputs for further analysis and manuscript preparation.
+
+Available formats include:
+
+- PDF.
+- Microsoft Word.
+- Excel.
+- CSV.
+- JSON.
+- PRISMA flow diagrams.
+
+---
+
+## Explore All 13 Free Research Tools
+
+EvidenceFlow provides standalone systematic review tools, statistical calculators, research templates and methodological resources.
+
+**All 13 tools are free to use, require no account and run directly in your browser.**
+
+### Systematic Review Tools
+
+| No. | Free Tool | Description |
+|---|---|---|
+| 1 | [PRISMA 2020 Flow Diagram Generator](https://evidenceflow.in/tools/prisma-flow-diagram) | Generate and export PRISMA 2020 flow diagrams as PNG or PDF. |
+| 2 | [Data Extraction Template](https://evidenceflow.in/tools/data-extraction-template) | Download structured systematic review extraction templates in Excel and CSV. |
+| 3 | [Title and Abstract Screening Guide](https://evidenceflow.in/tools/title-abstract-screening-guide) | Learn systematic screening and dual-review methodology. |
+| 4 | [Effect Size Calculator](https://evidenceflow.in/tools/effect-size-calculator) | Calculate Cohen's d, Hedges' g, odds ratio, risk ratio and risk difference. |
+| 5 | [Systematic Review Protocol Template](https://evidenceflow.in/tools/systematic-review-protocol-template) | Create a structured review protocol covering PICO, eligibility and methodology. |
+
+### Statistical and Meta-Analysis Calculators
+
+| No. | Free Tool | Description |
+|---|---|---|
+| 6 | [I² Heterogeneity Calculator](https://evidenceflow.in/tools/i2-calculator) | Calculate Cochran's Q, I² and Tau². |
+| 7 | [Forest Plot Generator](https://evidenceflow.in/tools/forest-plot-generator) | Generate forest plots from study-level effect estimates. |
+| 8 | [Meta-Analysis Calculator](https://evidenceflow.in/tools/meta-analysis-calculator) | Perform fixed-effect and random-effects meta-analysis. |
+| 9 | [Cochrane RoB 2 Calculator](https://evidenceflow.in/tools/rob-2-calculator) | Assess risk of bias using the RoB 2 signalling questions. |
+| 10 | [Meta-Regression Calculator](https://evidenceflow.in/tools/meta-regression-calculator) | Regress effect size on a continuous moderator - year, dose, sample size - with residual heterogeneity. |
+
+### Research Design and Sample Size Calculators
+
+| No. | Free Tool | Description |
+|---|---|---|
+| 11 | [Search Strategy Translator](https://evidenceflow.in/tools/search-strategy-translator) | Translate Boolean search concepts into PubMed, Embase, Scopus, CENTRAL and Web of Science syntax. |
+| 12 | [Sample Size Calculator](https://evidenceflow.in/tools/sample-size-calculator) | Calculate required sample sizes for two-group comparisons. |
+| 13 | [Non-Inferiority Sample Size Calculator](https://evidenceflow.in/tools/non-inferiority-sample-size-calculator) | Calculate sample sizes for non-inferiority clinical trials. |
+
+**Explore all tools:** https://evidenceflow.in/tools
+
+---
+
+## How to Use EvidenceFlow
+
+Getting started does not require specialised technical knowledge.
+
+### Step 1: Create Your Research Project
+
+Visit [EvidenceFlow](https://evidenceflow.in/) and create a free account.
+
+[Start Your Free Project](https://evidenceflow.in/signup)
+
+### Step 2: Define Your Research Question
+
+Set up your research question using the PICO framework:
+
+- Population.
+- Intervention.
+- Comparator.
+- Outcome.
+
+Define your inclusion and exclusion criteria before screening.
+
+### Step 3: Import Research Publications
+
+Import your literature using:
+
+- PubMed.
+- RIS.
+- BibTeX.
+- CSV.
+
+Upload full-text PDFs where available.
+
+### Step 4: Screen Your Literature
+
+Review titles, abstracts and full texts.
+
+Use independent reviewer assessments, AI-assisted relevance scoring and conflict resolution.
+
+### Step 5: Extract Data and Assess Risk of Bias
+
+Extract study characteristics, sample sizes, outcomes and effect estimates, and assess risk of bias with RoB 2, ROBINS-I, or the Newcastle-Ottawa Scale.
+
+### Step 6: Perform Meta-Analysis
+
+Use the integrated statistical engine to calculate pooled effects, heterogeneity statistics and generate forest and funnel plots.
+
+### Step 7: Generate PRISMA Reports
+
+Generate PRISMA 2020 flow diagrams based on your review workflow.
+
+### Step 8: Export Your Research
+
+Download your results and research reports in supported formats for further analysis, collaboration and manuscript preparation.
+
+**Read the complete documentation:** [EvidenceFlow Documentation](https://evidenceflow.in/app/docs)
+
+---
+
+## Research Databases and Open Science Resources
+
+EvidenceFlow works with established scholarly discovery services, bibliographic standards and research reporting frameworks.
+
+Explore these resources:
+
+| Resource | Purpose |
 |---|---|
-| [PRISMA 2020 Flow Diagram](https://evidenceflow.in/tools/prisma-flow-diagram) | Enter identification, screening, and inclusion counts and export a PRISMA 2020 diagram as PNG or PDF. |
-| [Data Extraction Template](https://evidenceflow.in/tools/data-extraction-template) | Structured systematic-review extraction form with PICO, 2×2 counts, continuous outcomes, and risk of bias. Free Excel and CSV download. |
-| [Title/Abstract Screening Guide](https://evidenceflow.in/tools/title-abstract-screening-guide) | Step-by-step dual-review workflow plus a practice worksheet for new screeners. |
-| [Effect Size Calculator](https://evidenceflow.in/tools/effect-size-calculator) | Cohen's d, Hedges' g from means and SDs, or odds ratio, risk ratio, and risk difference from a 2×2 table. |
-| [Protocol Template](https://evidenceflow.in/tools/systematic-review-protocol-template) | PRISMA-P-style protocol covering PICO, eligibility, search, selection, bias, and synthesis. |
-| [I² Calculator](https://evidenceflow.in/tools/i2-calculator) | Compute Cochran's Q, I², and τ² from a list of study effect sizes and standard errors. |
-| [Forest Plot Generator](https://evidenceflow.in/tools/forest-plot-generator) | Create a forest plot with study confidence intervals and a fixed-effect pooled estimate. |
-| [Meta-Analysis Calculator](https://evidenceflow.in/tools/meta-analysis-calculator) | Pool study effects with fixed or DerSimonian-Laird random effects; calculate Q, I², and τ². |
-| [RoB 2 Calculator](https://evidenceflow.in/tools/rob-2-calculator) | Answer Cochrane RoB 2 signalling questions and view suggested domain and overall judgments. |
-| [Search Strategy Translator](https://evidenceflow.in/tools/search-strategy-translator) | Translate Boolean search concepts into PubMed, Embase, Scopus, CENTRAL, and Web of Science syntax. |
-| [Sample Size Calculator](https://evidenceflow.in/tools/sample-size-calculator) | Required participants per group to detect a difference between two proportions or two means. |
-| [Non-Inferiority Sample Size Calculator](https://evidenceflow.in/tools/non-inferiority-sample-size-calculator) | Required participants per group for a one-sided non-inferiority trial against a pre-specified margin. |
-| [Meta-Regression Calculator](https://evidenceflow.in/tools/meta-regression-calculator) | Weighted regression of effect size on a continuous moderator — year, dose, sample size — with residual heterogeneity. |
+| [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | Biomedical and life sciences literature. |
+| [Crossref](https://www.crossref.org/) | Scholarly metadata and DOI records. |
+| [OpenAlex](https://openalex.org/) | Open scholarly knowledge graph. |
+| [PRISMA](https://www.prisma-statement.org/) | Reporting guidelines for systematic reviews. |
+| [RIS Format](https://en.wikipedia.org/wiki/RIS_(file_format)) | Bibliographic reference exchange format. |
+| [BibTeX](https://www.bibtex.org/) | Bibliographic reference management format. |
 
-See the full list at **[evidenceflow.in/tools](https://evidenceflow.in/tools)**.
+EvidenceFlow aims to support transparent, reproducible and portable research workflows.
+
+---
+
+## Who Should Use EvidenceFlow?
+
+| Research Community | Applications |
+|---|---|
+| Clinical Researchers | Clinical systematic reviews and meta-analysis. |
+| Medical Students | Dissertation literature reviews and evidence synthesis. |
+| Epidemiologists | Population-level research and evidence assessment. |
+| Bioinformaticians | GWAS, RNA-seq and genomic evidence synthesis. |
+| Public Health Researchers | Evidence-based healthcare and intervention research. |
+| Universities | Collaborative academic research projects. |
+| Research Organisations | Multi-reviewer evidence synthesis workflows. |
+
+---
+
+## Free Platform and Pricing
+
+EvidenceFlow follows a free-core model.
+
+| Feature | Free Core | AI Assistant |
+|---|---|---|
+| Literature Import | ✓ | ✓ |
+| Automatic Deduplication | ✓ | ✓ |
+| Manual Screening | ✓ | ✓ |
+| Collaborative Reviews | ✓ | ✓ |
+| Data Extraction | ✓ | ✓ |
+| Risk of Bias (RoB 2, ROBINS-I, Newcastle-Ottawa) | ✓ | ✓ |
+| Meta-Analysis | ✓ | ✓ |
+| PRISMA 2020 Reporting | ✓ | ✓ |
+| Research Exports | ✓ | ✓ |
+| AI-Assisted Screening | Limited trial | ✓ |
+| AI Extraction Auto-Fill | Limited trial | ✓ |
+| AI Manuscript Drafting | Limited trial | ✓ |
+
+The core research workflow is free, with no subscription or reviewer-seat limits. AI-assisted features are available through an optional paid upgrade.
+
+[View EvidenceFlow Pricing](https://evidenceflow.in/pricing)
+
+---
+
+## Documentation and Research Guides
+
+Explore additional resources to improve your systematic review methodology.
+
+- [EvidenceFlow Documentation](https://evidenceflow.in/app/docs)
+- [Systematic Review Methods Guides](https://evidenceflow.in/guides)
+- [Systematic Review Software](https://evidenceflow.in/systematic-review-software)
+- [Evidence Synthesis Software](https://evidenceflow.in/evidence-synthesis-software)
+- [Meta-Analysis Software](https://evidenceflow.in/meta-analysis-software)
+- [AI Literature Screening](https://evidenceflow.in/ai-literature-screening)
+- [Omics Evidence Synthesis](https://evidenceflow.in/omics-evidence-synthesis)
+- [EvidenceFlow Blog](https://evidenceflow.in/blog)
+
+---
+
+## Frequently Asked Questions
+
+### Is EvidenceFlow free?
+
+Yes. The core platform, including literature import, manual screening, data extraction, risk-of-bias assessment, meta-analysis and PRISMA reporting, is free. AI-assisted features have an optional paid upgrade.
+
+### Is EvidenceFlow suitable for systematic reviews?
+
+Yes. EvidenceFlow provides literature import, duplicate detection, collaborative screening, structured extraction, risk-of-bias assessment, meta-analysis and PRISMA 2020 reporting.
+
+### Does EvidenceFlow support meta-analysis?
+
+Yes. It supports fixed-effect and random-effects models (DerSimonian-Laird or REML), heterogeneity statistics, meta-regression, publication bias tests, forest plots and funnel plots.
+
+### What risk-of-bias tools does EvidenceFlow support?
+
+Cochrane RoB 2 for randomized trials, ROBINS-I for non-randomized studies, and the Newcastle-Ottawa Scale for cohort and case-control studies - each with signalling questions and an auto-suggested judgment a reviewer can override.
+
+### Can multiple reviewers work on the same review?
+
+Yes. EvidenceFlow supports collaborative projects, independent reviewer assessments, blind screening and conflict resolution.
+
+### Does EvidenceFlow support biomedical and genomic research?
+
+Yes. Its omics capabilities include GWAS variant aggregation, RNA-seq evidence summaries and rare-variant exploration.
+
+### Are the free research calculators available without registration?
+
+Yes. The 13 standalone tools can be accessed without creating an account or purchasing a subscription.
+
+### Is EvidenceFlow open source?
+
+EvidenceFlow is proprietary hosted software. Its core platform is free to use, but the application source code is not licensed for copying or redistribution. See the [Software License](https://evidenceflow.in/license).
+
+---
+
+## About EvidenceFlow
+
+EvidenceFlow is developed to make evidence synthesis more accessible to researchers and academic communities.
+
+We believe research workflows should be:
+
+- Transparent.
+- Reproducible.
+- Collaborative.
+- Methodologically sound.
+- Accessible.
+- Portable.
+
+Our mission is to reduce the operational complexity of systematic reviews and help researchers spend more time evaluating scientific evidence.
 
 ---
 
 <div align="center">
 
-**[evidenceflow.in](https://evidenceflow.in)**
+# Start Your Next Research Project with EvidenceFlow
+
+**One platform. Thirteen free research tools. A complete evidence synthesis workflow.**
+
+[![Visit EvidenceFlow](https://img.shields.io/badge/Visit_EvidenceFlow-Start_Free-2563eb?style=for-the-badge)](https://evidenceflow.in/)
+
+[Website](https://evidenceflow.in/) · [Free Tools](https://evidenceflow.in/tools) · [Documentation](https://evidenceflow.in/app/docs) · [Pricing](https://evidenceflow.in/pricing) · [Contact](https://evidenceflow.in/contact)
+
+*EvidenceFlow — Making evidence synthesis simpler, faster and more reproducible.*
 
 </div>
