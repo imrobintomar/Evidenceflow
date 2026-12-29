@@ -15,6 +15,7 @@
 [![Free Tools](https://img.shields.io/badge/Free_Research_Tools-13-16a34a?style=for-the-badge)](https://evidenceflow.in/tools)
 [![Documentation](https://img.shields.io/badge/Documentation-Read_Docs-7c3aed?style=for-the-badge)](https://evidenceflow.in/app/docs)
 [![Pricing](https://img.shields.io/badge/Core_Platform-Free-059669?style=for-the-badge)](https://evidenceflow.in/pricing)
+[![Blog](https://img.shields.io/badge/Blog-Read_More-ea580c?style=for-the-badge)](https://evidenceflow.in/blog)
 
 **Used by researchers worldwide**
 
